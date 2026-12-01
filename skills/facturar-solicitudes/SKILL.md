@@ -63,6 +63,7 @@ usa la skill `facturar-manifiestos`; para facturas sin solicitud,
    la skill `completar-enviar-facturas`: `preparar_completar_enviar_facturas`
    con tipo `CXC`, el número de la factura y `hasta` `DIAN` o `RNDC`, y luego
    `completar_enviar_facturas` con una sola confirmación.
-10. Si una llamada se interrumpe, usa `consultar_resultado_facturacion` y no
-    reenvíes. Si un paso de la edición falla, no se aplica ningún cambio: informa
+10. Si se interrumpe la facturación o la edición, usa
+   `consultar_resultado_facturacion`; si se interrumpe `completar_enviar_facturas`,
+   usa `consultar_completar_enviar_facturas`. No reenvíes. Si un paso de la edición falla, no se aplica ningún cambio: informa
     el motivo.
