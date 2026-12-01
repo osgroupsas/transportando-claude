@@ -29,8 +29,9 @@ La primera vez que uses una herramienta, Claude abre Transportando para que inic
 | `facturar-manifiestos`      | Crear borradores de factura CxC de uno o varios manifiestos.                                                                             |
 | `facturar-solicitudes`      | Revisar la rentabilidad de las solicitudes de facturación, facturarlas y editar la factura.                                              |
 | `registrar-facturas`        | Registrar facturas CxC directas o facturas de proveedor CxP con sus soportes.                                                            |
-| `completar-enviar-facturas` | Completar facturas CxC o CxP, notas CxC y documentos soporte, enviarlos a la DIAN y reportar las CxC al RNDC, con una sola confirmación. |
 | `anular-viaje`              | Anular una orden de cargue o un manifiesto con sus documentos relacionados.                                                              |
+| `completar-anticipos`       | Pasar a Completado uno o varios anticipos de proveedor en borrador, con confirmación.                                                    |
+| `completar-enviar-facturas` | Completar facturas CxC o CxP, notas CxC y documentos soporte, enviarlos a la DIAN y reportar las CxC al RNDC, con una sola confirmación. |
 | `consultar-y-diagnosticar`  | Consultar manifiestos, vehículos, terceros y precintos, y diagnosticar por qué falló una operación.                                      |
 | `consultar-indicadores`     | Responder cuánto facturó o movió un vehículo, la facturación por cliente, agencia o comercial, lo pendiente por facturar y la cartera.   |
 
