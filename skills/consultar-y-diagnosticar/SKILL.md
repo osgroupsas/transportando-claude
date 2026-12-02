@@ -14,6 +14,8 @@ Usa las herramientas del MCP Transportando conectado. Solo consultan, salvo
 | --------------------------------------------------- | --------------------------------------------------------------------- |
 | Datos, remesas o autorización RNDC de un manifiesto | `consultar_manifiesto` con el número visible                          |
 | Ficha, propietario o tenedor de un vehículo         | `consultar_vehiculo` con la placa completa                            |
+| Vencimiento de SOAT, tecnomecánica o autorización   | `consultar_vehiculo` con la placa completa                            |
+| Vencimiento de licencia o seguridad social          | `consultar_conductor` con el nombre o el documento                    |
 | Teléfono o celular de un conductor o tercero        | `consultar_contacto_tercero`                                          |
 | Precintos disponibles o asignados                   | `consultar_precintos`                                                 |
 | Manifiestos sin autorización                        | `listar_manifiestos_sin_autorizacion` (skill `autorizar-manifiestos`) |
