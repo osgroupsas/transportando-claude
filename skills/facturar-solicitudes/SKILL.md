@@ -1,6 +1,6 @@
 ---
 name: facturar-solicitudes
-description: Úsala cuando el usuario quiera revisar en Transportando las solicitudes de facturación completadas de un cliente o una fecha, con sus valores y la rentabilidad de cada línea; facturarlas; o editar una factura CxC (fecha, comercial, subcentro de costo, observaciones, retenciones, completarla o reactivarla). Siempre con confirmación.
+description: Úsala cuando el usuario quiera revisar en Transportando las solicitudes de facturación completadas de un cliente o una fecha, con sus valores y la rentabilidad de cada línea; facturarlas; o editar una factura CxC (fecha, comercial, subcentro de costo del encabezado o de algunas líneas, observaciones, retenciones, completarla o reactivarla). Siempre con confirmación.
 ---
 
 # Facturación de solicitudes
@@ -52,6 +52,12 @@ usa la skill `facturar-manifiestos`; para facturas sin solicitud,
    `preparar_actualizar_factura_cxc` con el número de factura y solo los
    cambios pedidos. El subcentro (`costo_id`) pasa también a todas las líneas,
    como en el TMS, salvo que el usuario pida `subcentro_en_lineas: false`.
+   Para cambiar el subcentro solo de algunas líneas, usa `subcentros_lineas`:
+   un grupo por subcentro con las remesas, manifiestos, servicios de otro
+   proveedor (`servicios_otro_proveedor`) o números de línea que nombre el
+   usuario (por ejemplo, "ponle el subcentro ABC123 a las líneas de las
+   remesas 120 y 121"). Las demás líneas y el encabezado no cambian. Si una
+   referencia no está en la factura, dile cuáles tiene y pregunta.
    Muestra el antes y después de cada paso y confirma con
    `actualizar_factura_cxc`. Una factura completada se reactiva primero para
    editarla; una ya enviada a la DIAN no se puede reactivar.
@@ -64,6 +70,6 @@ usa la skill `facturar-manifiestos`; para facturas sin solicitud,
    con tipo `CXC`, el número de la factura y `hasta` `DIAN` o `RNDC`, y luego
    `completar_enviar_facturas` con una sola confirmación.
 10. Si se interrumpe la facturación o la edición, usa
-   `consultar_resultado_facturacion`; si se interrumpe `completar_enviar_facturas`,
-   usa `consultar_completar_enviar_facturas`. No reenvíes. Si un paso de la edición falla, no se aplica ningún cambio: informa
+    `consultar_resultado_facturacion`; si se interrumpe `completar_enviar_facturas`,
+    usa `consultar_completar_enviar_facturas`. No reenvíes. Si un paso de la edición falla, no se aplica ningún cambio: informa
     el motivo.
