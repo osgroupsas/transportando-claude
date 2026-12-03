@@ -27,6 +27,9 @@ igual para texto y dictado: no captura audio ni necesita otras credenciales.
    `limpiar_campos.manifiesto` o `limpiar_campos.manifiesto_referencia`; después
    aporta los valores nuevos. Agrupa únicamente los faltantes que puede resolver el usuario.
    Explica los bloqueos que requieren intervención en el TMS y ofrece el enlace.
+   Si llega `configuraciones_por_ajustar`, indica cada opción con su etiqueta,
+   su nombre tal como aparece en Especiales → Configuraciones, el grupo, el
+   ajuste y su enlace; la cambia un usuario con Configuraciones — Actualizar.
    Una carga, una entrega y una remesa; los viajes más complejos continúan allí.
 6. Respeta los valores económicos del documento anterior y los datos explícitos.
    Ante un conflicto con la regla vigente, muestra la alternativa y pregunta.
